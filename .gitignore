@@ -18,6 +18,7 @@ pnpm-debug.log*
 .env
 .env.*
 !.env.example
+!.env.*.example
 
 # Editor / OS
 .DS_Store
@@ -36,3 +37,4 @@ Thumbs.db
 
 # Agent scratch space
 /.agent-tmp/
+/.codex-remote-attachments/
