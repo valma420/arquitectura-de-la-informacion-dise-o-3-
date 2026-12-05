@@ -18,6 +18,8 @@ const site = processEnv.PUBLIC_SITE_URL ?? env.PUBLIC_SITE_URL ?? 'https://examp
  */
 export default defineConfig({
   site,
+  // Preserve inline whitespace when upgrading from Astro 5.
+  compressHTML: true,
 
   // Tailwind CSS v4 is wired through the official Vite plugin (CSS-first config).
   vite: {

@@ -38,7 +38,7 @@ site coherent and deployable between design iterations.
 
 | Concern         | Tool                                                           |
 | --------------- | -------------------------------------------------------------- |
-| Framework       | Astro 5, static output and no UI framework                     |
+| Framework       | Astro 7, static output and no UI framework                     |
 | Language        | TypeScript in strict mode                                      |
 | Styling         | Tailwind CSS 4 plus component CSS and shared custom properties |
 | Motion          | GSAP with ScrollTrigger and Lenis smooth scrolling             |
@@ -51,7 +51,7 @@ site coherent and deployable between design iterations.
 
 Astro's locked runtime accepts:
 
-- Node.js `18.20.8`, `^20.3.0` or `>=22.0.0`;
+- Node.js `>=22.23.4`.
 - npm `>=9.6.5`.
 
 Node 22 is the recommended development runtime.
